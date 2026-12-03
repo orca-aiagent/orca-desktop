@@ -1,0 +1,9 @@
+runtime: local
+worktree_root: .orca-worktrees
+default_agent: claude-code
+supported_agents:
+  - claude-code
+  - codex
+  - grok
+  - opencode
+usage_meter_opt_in: false
